@@ -1,48 +1,50 @@
 # Google-Play-Store-App-Data-Analysis
-## Project Overview
-This project analyzes the Google Play Store dataset to understand app performance, user ratings, installs, and category popularity. The goal is to extract meaningful insights from the dataset using Python-based data analysis techniques.
+## 📌 Project Overview
+This project analyzes Google Play Store apps and builds a machine learning model to predict app ratings based on various features.
 
-## Objectives
-- Analyze app ratings and reviews
-- Identify top-performing app categories
-- Understand the relationship between installs and ratings
-- Detect trends in app pricing and popularity
+## 📊 Dataset
+The dataset includes:
+- App name
+- Category
+- Reviews
+- Installs
+- Type (Free/Paid)
+- Price
+- Content rating
+- Genres
 
-## Tools & Technologies
+## 🛠 Technologies
 - Python
 - Pandas
-- NumPy
 - Matplotlib
 - Seaborn
 - Scikit-learn
-- Jupyter Notebook
 
-## Dataset
-The dataset contains information about:
-- App name
-- Category
-- Rating
-- Reviews
-- Installs
-- Price
-- Content Rating
+## 🔍 Project Workflow
+1. Data Cleaning
+2. Handling Missing Values
+3. Exploratory Data Analysis
+4. Feature Engineering
+5. Machine Learning Model
 
-## Project Steps
-1. Data Cleaning and Preprocessing
-2. Exploratory Data Analysis (EDA)
-3. Data Visualization
-4. Statistical Insights
-5. Machine Learning Model for Rating Prediction
+## 🤖 Machine Learning Model
+Random Forest Regressor
 
-## Key Insights
-- Most apps are concentrated in a few major categories.
-- Free apps dominate the market compared to paid apps.
-- Apps with higher installs generally have better ratings.
+## 📈 Visualizations
+- Rating distribution
+- Category popularity
+- Free vs paid apps
+- Reviews vs rating relationship
+- Feature importance chart
 
-## Files Included
-- `playstore_analysis.ipynb`
-- `googleplaystore.csv`
-- `project_report.pdf`
+## 🎯 Key Insights
+- Free apps dominate the Play Store.
+- Higher review counts tend to correlate with higher ratings.
+
+## 🚀 How to Run
+```bash
+pip install pandas numpy matplotlib seaborn scikit-learn
+jupyter notebook
 
 ## Author
 Rachit Khandelwal
